@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:58:17.662Z",
+  "generatedAt": "2026-12-08T05:27:08.979Z",
   "source": "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv",
-  "recordCount": 435902,
+  "recordCount": 435906,
   "columns": [
     "ATCOCode",
     "NaptanCode",
@@ -18,10 +18,10 @@
     "Status"
   ],
   "conversionErrors": [],
-  "csvHash": "937fd5c37bc606c0",
-  "csvGzHash": "d05fa11a9c51c8c8",
-  "csvGzSize": 12690241,
-  "jsonHash": "4149e93cad38c375",
+  "csvHash": "de75a7a0e1d91ad2",
+  "csvGzHash": "9a6e566fdb51c515",
+  "csvGzSize": 12690438,
+  "jsonHash": "40eafaed5d1c9b4e",
   "rrl": {
     "checkedAt": "2026-12-07T08:58:17.662Z",
     "generation": "1796054953895378",
