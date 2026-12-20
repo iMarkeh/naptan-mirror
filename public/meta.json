@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:57:52.661Z",
+  "generatedAt": "2026-12-20T05:40:11.419Z",
   "source": "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv",
   "recordCount": 436052,
   "columns": [
@@ -23,7 +23,7 @@
   "csvGzSize": 12708930,
   "jsonHash": "ad8caa14d0f343c6",
   "rrl": {
-    "checkedAt": "2026-12-18T20:48:47.407Z",
+    "checkedAt": "2026-12-20T05:40:11.419Z",
     "generation": "1797262461273777",
     "etag": "\"f04b73477d87f8410ac837ca637d86f9\"",
     "datasetUpdatedAt": "2026-12-14T15:34:21.000Z",
