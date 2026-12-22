@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:13:20.696Z",
+  "generatedAt": "2026-12-22T07:03:14.437Z",
   "source": "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv",
   "recordCount": 436058,
   "columns": [
@@ -23,11 +23,11 @@
   "csvGzSize": 12709855,
   "jsonHash": "5518db270415501d",
   "rrl": {
-    "checkedAt": "2026-12-21T06:21:09.868Z",
-    "generation": "1797262461273777",
-    "etag": "\"f04b73477d87f8410ac837ca637d86f9\"",
-    "datasetUpdatedAt": "2026-12-14T15:34:21.000Z",
-    "recordCount": 3639,
+    "checkedAt": "2026-12-22T07:03:13.413Z",
+    "generation": "1797856027723024",
+    "etag": "\"5aaf09d84395c84bb0d8a2484a084390\"",
+    "datasetUpdatedAt": "2026-12-21T12:27:07.000Z",
+    "recordCount": 3642,
     "columns": [
       "AtcoCode",
       "CommonName_EN",
@@ -42,10 +42,10 @@
       "SFOCode",
       "MarkedStopAtcoCode"
     ],
-    "csvHash": "dffabea90b3eaacd",
+    "csvHash": "496ef7815afb7381",
     "csvUrl": "https://github.com/iMarkeh/naptan-mirror/releases/download/data/rrl.csv",
     "source": "https://rrl.api.dft.gov.uk/v1/rail-replacement/stops/download?format=csv",
-    "status": "unchanged"
+    "status": "updated"
   },
   "formats": {
     "json": "https://github.com/iMarkeh/naptan-mirror/releases/download/data/naptan.json",
