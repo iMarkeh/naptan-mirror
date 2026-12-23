@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:33:52.546Z",
+  "generatedAt": "2026-12-23T15:59:50.158Z",
   "source": "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv",
-  "recordCount": 436058,
+  "recordCount": 436066,
   "columns": [
     "ATCOCode",
     "NaptanCode",
@@ -18,15 +18,15 @@
     "Status"
   ],
   "conversionErrors": [],
-  "csvHash": "95c2176e204e6ae8",
-  "csvGzHash": "92c42ecceb3237ff",
-  "csvGzSize": 12710146,
-  "jsonHash": "1b610176ca3f96db",
+  "csvHash": "b6d8b1807325db53",
+  "csvGzHash": "f644e0730120806c",
+  "csvGzSize": 12710374,
+  "jsonHash": "6ed98f86c4239a3c",
   "rrl": {
-    "checkedAt": "2026-12-22T07:03:13.413Z",
-    "generation": "1797856027723024",
-    "etag": "\"5aaf09d84395c84bb0d8a2484a084390\"",
-    "datasetUpdatedAt": "2026-12-21T12:27:07.000Z",
+    "checkedAt": "2026-12-23T15:59:49.407Z",
+    "generation": "1798039384148122",
+    "etag": "\"bb777f547a131453bb7f64b1bea571f7\"",
+    "datasetUpdatedAt": "2026-12-23T15:23:04.000Z",
     "recordCount": 3642,
     "columns": [
       "AtcoCode",
@@ -42,7 +42,7 @@
       "SFOCode",
       "MarkedStopAtcoCode"
     ],
-    "csvHash": "496ef7815afb7381",
+    "csvHash": "f67c768f1cc3f826",
     "csvUrl": "https://github.com/iMarkeh/naptan-mirror/releases/download/data/rrl.csv",
     "source": "https://rrl.api.dft.gov.uk/v1/rail-replacement/stops/download?format=csv",
     "status": "updated"
