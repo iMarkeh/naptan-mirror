@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:56:01.376Z",
+  "generatedAt": "2026-12-24T21:33:23.931Z",
   "source": "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv",
   "recordCount": 436069,
   "columns": [
@@ -23,7 +23,7 @@
   "csvGzSize": 12710540,
   "jsonHash": "157e3753139b0cdc",
   "rrl": {
-    "checkedAt": "2026-12-23T15:59:49.407Z",
+    "checkedAt": "2026-12-24T21:33:23.930Z",
     "generation": "1798039384148122",
     "etag": "\"bb777f547a131453bb7f64b1bea571f7\"",
     "datasetUpdatedAt": "2026-12-23T15:23:04.000Z",
@@ -45,7 +45,7 @@
     "csvHash": "f67c768f1cc3f826",
     "csvUrl": "https://github.com/iMarkeh/naptan-mirror/releases/download/data/rrl.csv",
     "source": "https://rrl.api.dft.gov.uk/v1/rail-replacement/stops/download?format=csv",
-    "status": "updated"
+    "status": "unchanged"
   },
   "formats": {
     "json": "https://github.com/iMarkeh/naptan-mirror/releases/download/data/naptan.json",
